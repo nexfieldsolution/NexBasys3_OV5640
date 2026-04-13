@@ -1,0 +1,474 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Mar 16 17:22:07 2026
+# Process ID: 3432722
+# Current directory: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/synth_1
+# Command line: vivado -log top_level.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_level.tcl
+# Log file: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/synth_1/top_level.vds
+# Journal file: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/synth_1/vivado.jou
+# Running On        :ubuntu-planet
+# Platform          :Ubuntu
+# Operating System  :Ubuntu 22.04.5 LTS
+# Processor Detail  :Intel(R) Core(TM) i5-6500 CPU @ 3.20GHz
+# CPU Frequency     :3199.999 MHz
+# CPU Physical cores:4
+# CPU Logical cores :4
+# Host memory       :50393 MB
+# Swap memory       :8589 MB
+# Total Virtual     :58982 MB
+# Available Virtual :30084 MB
+#-----------------------------------------------------------
+source top_level.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1372.855 ; gain = 12.898 ; free physical = 3882 ; free virtual = 28356
+Command: read_checkpoint -auto_incremental -incremental /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.srcs/utils_1/imports/synth_1/top_level.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.srcs/utils_1/imports/synth_1/top_level.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top top_level -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Device 21-9227] Part: xc7a35tcpg236-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3432842
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2126.398 ; gain = 414.566 ; free physical = 2854 ; free virtual = 27323
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_level' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:3]
+INFO: [Synth 8-6157] synthesizing module 'clocking' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:3]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [/tools/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:82508]
+	Parameter CLKFBOUT_MULT_F bound to: 10.000000 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 10.000000 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 20.000000 - type: double 
+	Parameter CLKOUT1_DIVIDE bound to: 40 - type: integer 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [/tools/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:82508]
+WARNING: [Synth 8-7071] port 'CLKFBOUTB' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT0B' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT1B' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT2' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT2B' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT3' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT3B' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT4' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT5' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'CLKOUT6' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7071] port 'LOCKED' of module 'MMCME2_BASE' is unconnected for instance 'mmcm_inst' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+WARNING: [Synth 8-7023] instance 'mmcm_inst' of module 'MMCME2_BASE' has 18 connections declared, but only 7 given [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:17]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/tools/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [/tools/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1951]
+INFO: [Synth 8-6155] done synthesizing module 'clocking' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/clocking.v:3]
+INFO: [Synth 8-6157] synthesizing module 'i2c_config' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_config.v:1]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_top' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_top.v:1]
+INFO: [Synth 8-226] default block is never used [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_top.v:67]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_byte_ctrl' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_byte_ctrl.v:75]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master_bit_ctrl' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_bit_ctrl.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_bit_ctrl' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_bit_ctrl.v:143]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_byte_ctrl' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_byte_ctrl.v:75]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master_top' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_master_top.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_config' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_config.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lut_ov5640_rgb565_1280_720' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/lut_ov5640_rgb565_1280_720.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'lut_ov5640_rgb565_1280_720' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/lut_ov5640_rgb565_1280_720.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ov5640_capture' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/ov5640_capture.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'ov5640_capture' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/ov5640_capture.v:3]
+INFO: [Synth 8-6157] synthesizing module 'frame_buffer' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/frame_buffer.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'frame_buffer' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/frame_buffer.v:4]
+INFO: [Synth 8-6157] synthesizing module 'vga' [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/vga.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'vga' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/vga.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'top_level' (0#1) [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:3]
+WARNING: [Synth 8-7137] Register i2c_write_req_reg in module i2c_config has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_config.v:72]
+WARNING: [Synth 8-3848] Net i2c_read_req in module/entity i2c_config does not have driver. [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/i2c_master/i2c_config.v:28]
+WARNING: [Synth 8-6014] Unused sequential element btnu_sync_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:80]
+WARNING: [Synth 8-6014] Unused sequential element btnu_cnt_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:81]
+WARNING: [Synth 8-6014] Unused sequential element btnu_prev_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:82]
+WARNING: [Synth 8-6014] Unused sequential element btnd_sync_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:91]
+WARNING: [Synth 8-6014] Unused sequential element btnd_cnt_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:92]
+WARNING: [Synth 8-6014] Unused sequential element btnd_prev_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:93]
+WARNING: [Synth 8-6014] Unused sequential element bright_level_reg was removed.  [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/src/top_level.v:100]
+WARNING: [Synth 8-3917] design top_level has port ov5640_pwdn driven by constant 0
+WARNING: [Synth 8-3917] design top_level has port ov5640_reset driven by constant 1
+WARNING: [Synth 8-7129] Port i2c_slave_dev_addr[0] in module i2c_master_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btnu in module top_level is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btnd in module top_level is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2217.867 ; gain = 506.035 ; free physical = 2730 ; free virtual = 27192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2229.742 ; gain = 517.910 ; free physical = 2727 ; free virtual = 27199
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2229.742 ; gain = 517.910 ; free physical = 2727 ; free virtual = 27199
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2232.711 ; gain = 0.000 ; free physical = 2723 ; free virtual = 27196
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc]
+WARNING: [Vivado 12-507] No nets matched 'ov5640_pclk_IBUF'. [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc:79]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc:79]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_level_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_level_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Timing 38-2] Deriving generated clocks
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2373.523 ; gain = 0.000 ; free physical = 2715 ; free virtual = 27195
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2373.523 ; gain = 0.000 ; free physical = 2715 ; free virtual = 27195
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2717 ; free virtual = 27191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2717 ; free virtual = 27191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2717 ; free virtual = 27191
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'c_state_reg' in module 'i2c_master_bit_ctrl'
+INFO: [Synth 8-802] inferred FSM for state register 'c_state_reg' in module 'i2c_master_byte_ctrl'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_master_top'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_config'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |               000000000000000001 |               000000000000000000
+                 start_a |               000000000000000010 |               000000000000000001
+                 start_b |               000000000000000100 |               000000000000000010
+                 start_c |               000000000000001000 |               000000000000000100
+                 start_d |               000000000000010000 |               000000000000001000
+                 start_e |               000000000000100000 |               000000000000010000
+                  stop_a |               000000000001000000 |               000000000000100000
+                  stop_b |               000000000010000000 |               000000000001000000
+                  stop_c |               000000000100000000 |               000000000010000000
+                  stop_d |               000000001000000000 |               000000000100000000
+                    wr_a |               000000010000000000 |               000010000000000000
+                    wr_b |               000000100000000000 |               000100000000000000
+                    wr_c |               000001000000000000 |               001000000000000000
+                    wr_d |               000010000000000000 |               010000000000000000
+                    rd_a |               000100000000000000 |               000000001000000000
+                    rd_b |               001000000000000000 |               000000010000000000
+                    rd_c |               010000000000000000 |               000000100000000000
+                    rd_d |               100000000000000000 |               000001000000000000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'c_state_reg' using encoding 'one-hot' in module 'i2c_master_bit_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_IDLE |                              000 |                            00000
+                ST_START |                              001 |                            00001
+                 ST_READ |                              010 |                            00010
+                ST_WRITE |                              011 |                            00100
+                  ST_ACK |                              100 |                            01000
+                 ST_STOP |                              101 |                            10000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'c_state_reg' using encoding 'sequential' in module 'i2c_master_byte_ctrl'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                             0110 |                             0000
+           S_WR_DEV_ADDR |                             1001 |                             0001
+           S_WR_REG_ADDR |                             0100 |                             0010
+          S_WR_REG_ADDR1 |                             0101 |                             1101
+               S_WR_DATA |                             0000 |                             0011
+          S_RD_DEV_ADDR0 |                             1011 |                             0110
+           S_WR_ERR_NACK |                             1010 |                             0101
+               S_WR_STOP |                             0001 |                             1011
+                S_WR_ACK |                             0010 |                             0100
+           S_RD_REG_ADDR |                             1101 |                             0111
+          S_RD_REG_ADDR1 |                             1110 |                             1110
+          S_RD_DEV_ADDR1 |                             1111 |                             1000
+               S_RD_DATA |                             1100 |                             1001
+               S_RD_STOP |                             0111 |                             1010
+                S_RD_ACK |                             1000 |                             1111
+                  S_WAIT |                             0011 |                             1100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_master_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                               00 |                              000
+          S_WR_I2C_CHECK |                               01 |                              001
+                S_WR_I2C |                               10 |                              010
+           S_WR_I2C_DONE |                               11 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_config'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2717 ; free virtual = 27192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 1     
+	   2 Input   14 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               16 Bit    Registers := 2     
+	               14 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 3     
+	                8 Bit    Registers := 3     
+	                4 Bit    Registers := 4     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 4     
+	                1 Bit    Registers := 37    
++---RAMs : 
+	            1536K Bit	(131072 X 12 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 1     
+	  24 Input   18 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 2     
+	   4 Input   10 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   6 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 29    
+	   6 Input    4 Bit        Muxes := 1     
+	  15 Input    4 Bit        Muxes := 1     
+	   8 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 5     
+	  15 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 30    
+	  18 Input    1 Bit        Muxes := 5     
+	   6 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design top_level has port ov5640_pwdn driven by constant 0
+WARNING: [Synth 8-3917] design top_level has port ov5640_reset driven by constant 1
+WARNING: [Synth 8-7129] Port btnu in module top_level is either unconnected or has no load
+WARNING: [Synth 8-7129] Port btnd in module top_level is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2709 ; free virtual = 27186
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object             | PORT A (Depth x Width) | W | R | PORT B (Depth x Width)  | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|top_level   | u_frame_buffer/mem_reg | 128 K x 12(NO_CHANGE)  | W |   | 128 K x 12(WRITE_FIRST) |   | R | Port A and B     | 0      | 48     | 
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2700 ; free virtual = 27177
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2700 ; free virtual = 27177
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object             | PORT A (Depth x Width) | W | R | PORT B (Depth x Width)  | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|top_level   | u_frame_buffer/mem_reg | 128 K x 12(NO_CHANGE)  | W |   | 128 K x 12(WRITE_FIRST) |   | R | Port A and B     | 0      | 48     | 
++------------+------------------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_1_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_frame_buffer/mem_reg_3_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2700 ; free virtual = 27177
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     3|
+|2     |CARRY4      |    23|
+|3     |LUT1        |    36|
+|4     |LUT2        |    77|
+|5     |LUT3        |    37|
+|6     |LUT4        |    60|
+|7     |LUT5        |    90|
+|8     |LUT6        |   266|
+|9     |MMCME2_BASE |     1|
+|10    |MUXF7       |    14|
+|11    |RAMB36E1    |    48|
+|13    |FDCE        |    29|
+|14    |FDPE        |     2|
+|15    |FDRE        |   211|
+|16    |FDSE        |    25|
+|17    |IBUF        |    13|
+|18    |IOBUF       |     2|
+|19    |OBUF        |    20|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.523 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 5 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2373.523 ; gain = 517.910 ; free physical = 2698 ; free virtual = 27171
+Synthesis Optimization Complete : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 2373.531 ; gain = 661.691 ; free physical = 2698 ; free virtual = 27171
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2373.531 ; gain = 0.000 ; free physical = 2967 ; free virtual = 27440
+INFO: [Netlist 29-17] Analyzing 88 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2373.531 ; gain = 0.000 ; free physical = 3025 ; free virtual = 27499
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Synth Design complete | Checksum: f8a15ef3
+INFO: [Common 17-83] Releasing license: Synthesis
+82 Infos, 32 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:42 ; elapsed = 00:00:41 . Memory (MB): peak = 2373.531 ; gain = 993.707 ; free physical = 3025 ; free virtual = 27499
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1751.267; main = 1415.782; forked = 345.559
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3406.012; main = 2373.527; forked = 1032.484
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2397.535 ; gain = 0.000 ; free physical = 3025 ; free virtual = 27499
+INFO: [Common 17-1381] The checkpoint '/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/synth_1/top_level.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_level_utilization_synth.rpt -pb top_level_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 16 17:23:01 2026...

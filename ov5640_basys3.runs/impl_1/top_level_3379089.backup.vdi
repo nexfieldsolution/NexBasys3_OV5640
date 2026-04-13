@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Mar 16 15:35:29 2026
+# Process ID: 3379089
+# Current directory: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/impl_1
+# Command line: vivado -log top_level.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_level.tcl -notrace
+# Log file: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/impl_1/top_level.vdi
+# Journal file: /WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/Basys3_OV5640/Basys3_OV5640.runs/impl_1/vivado.jou
+# Running On        :ubuntu-planet
+# Platform          :Ubuntu
+# Operating System  :Ubuntu 22.04.5 LTS
+# Processor Detail  :Intel(R) Core(TM) i5-6500 CPU @ 3.20GHz
+# CPU Frequency     :3200.000 MHz
+# CPU Physical cores:4
+# CPU Logical cores :4
+# Host memory       :50393 MB
+# Swap memory       :8589 MB
+# Total Virtual     :58982 MB
+# Available Virtual :31251 MB
+#-----------------------------------------------------------
+source top_level.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1369.617 ; gain = 17.867 ; free physical = 5004 ; free virtual = 29486
+Command: link_design -top top_level -part xc7a35tcpg236-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Device 21-9227] Part: xc7a35tcpg236-1 does not have CEAM library.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1712.531 ; gain = 0.000 ; free physical = 4675 ; free virtual = 29157
+INFO: [Netlist 29-17] Analyzing 87 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/WORK/FPGA/Training/Basys3_Practice/Basys3_OV5640/constraints/Basys3_OV5640.xdc]

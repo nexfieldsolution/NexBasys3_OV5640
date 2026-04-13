@@ -1,0 +1,20 @@
+# Vivado Ignore list
+*.log
+*.jou
+*.str
+*.bak
+*.Xil/
+
+# Project metadata folders
+ov5640_basys3/*.cache/
+ov5640_basys3/*.hw/
+ov5640_basys3/*.ip_user_files/
+ov5640_basys3/*.runs/
+ov5640_basys3/*.sim/
+ov5640_basys3/*.srcs/utils_1/
+
+# Generated outputs
+*.mcs
+*.prm
+*.bit
+*.bin
